@@ -1,0 +1,33 @@
+{
+  "algorithm": "sha256 over path-sorted files, vercel-labs/skills lock file content hash",
+  "skill": {
+    "source": "skills/everything-rust",
+    "sourceHash": "48f19c4c32a826b568b5d23ae73d6fb0789fc9cc92dac5a00ec65a21215c7fc3",
+    "targets": {
+      "agents-skills/everything-rust": "48f19c4c32a826b568b5d23ae73d6fb0789fc9cc92dac5a00ec65a21215c7fc3",
+      "claude-skills/everything-rust": "48f19c4c32a826b568b5d23ae73d6fb0789fc9cc92dac5a00ec65a21215c7fc3"
+    }
+  },
+  "files": {
+    "README.md": {
+      "source": "skills/everything-rust/SKILL.md",
+      "sha256": "c7ddda2b9c5ff3bd815f880c8e2339b0608b70fe4f0c183491d3a76219ab7501"
+    },
+    "rules/agents/AGENTS.fragment.md": {
+      "source": "skills/everything-rust/SKILL.md",
+      "sha256": "429f8a9dd18570a3510cb0636dc240c80ec1e67bb7b22da09213641033f55225"
+    },
+    "rules/cline/everything-rust.md": {
+      "source": "skills/everything-rust/SKILL.md",
+      "sha256": "429f8a9dd18570a3510cb0636dc240c80ec1e67bb7b22da09213641033f55225"
+    },
+    "rules/copilot/everything-rust.instructions.md": {
+      "source": "skills/everything-rust/SKILL.md",
+      "sha256": "78e5ba9b98c81497a54f310ddbb64c380b1111440f1cf302c8ce0603047ca4e4"
+    },
+    "rules/cursor/everything-rust.mdc": {
+      "source": "skills/everything-rust/SKILL.md",
+      "sha256": "7656e3a403fa79eb07e82b7ebc1a76be5b5b045a181fb19e6a10d5aef86e5650"
+    }
+  }
+}
